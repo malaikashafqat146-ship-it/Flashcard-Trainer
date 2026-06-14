@@ -1,0 +1,65 @@
+{
+  "flashcards": [
+    {
+      "id": "1",
+      "word": "Bonjour",
+      "translation": "Hello",
+      "language": "French",
+      "category": "Greetings",
+      "difficulty": "Easy",
+      "example": "Bonjour, comment allez-vous?",
+      "isActive": true
+    },
+    {
+      "id": "2",
+      "word": "Gracias",
+      "translation": "Thank you",
+      "language": "Spanish",
+      "category": "Greetings",
+      "difficulty": "Easy",
+      "example": "Muchas gracias por tu ayuda.",
+      "isActive": true
+    },
+    {
+      "id": "3",
+      "word": "Hund",
+      "translation": "Dog",
+      "language": "German",
+      "category": "Animals",
+      "difficulty": "Easy",
+      "example": "Der Hund ist sehr freundlich.",
+      "isActive": true
+    },
+    {
+      "id": "4",
+      "word": "Bibliothèque",
+      "translation": "Library",
+      "language": "French",
+      "category": "Places",
+      "difficulty": "Medium",
+      "example": "Je vais à la bibliothèque.",
+      "isActive": true
+    },
+    {
+      "id": "5",
+      "word": "Mariposa",
+      "translation": "Butterfly",
+      "language": "Spanish",
+      "category": "Animals",
+      "difficulty": "Medium",
+      "example": "La mariposa es muy bonita.",
+      "isActive": true
+    },
+    {
+      "id": "6",
+      "word": "Krankenhaus",
+      "translation": "Hospital",
+      "language": "German",
+      "category": "Places",
+      "difficulty": "Hard",
+      "example": "Das Krankenhaus ist in der Stadtmitte.",
+      "isActive": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

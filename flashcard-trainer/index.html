@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlashLingo – Language Flashcard Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-brand">🌍 FlashLingo</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Practice</a>
+      <a href="admin.html">Admin Panel</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <h1>Practice Your Flashcards</h1>
+      <p>Filter by language or category, flip cards to test yourself, and add new words to learn.</p>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="filter-bar">
+      <select id="filterLanguage">
+        <option value="">All Languages</option>
+        <option value="French">French</option>
+        <option value="Spanish">Spanish</option>
+        <option value="German">German</option>
+      </select>
+
+      <select id="filterCategory">
+        <option value="">All Categories</option>
+        <option value="Greetings">Greetings</option>
+        <option value="Animals">Animals</option>
+        <option value="Places">Places</option>
+        <option value="Food">Food</option>
+        <option value="Travel">Travel</option>
+      </select>
+
+      <button id="applyFilter">Filter</button>
+    </section>
+
+    <!-- STATUS MESSAGES -->
+    <div id="loadingMsg" class="status-msg loading" style="display:none;">Loading flashcards...</div>
+    <div id="errorMsg" class="status-msg error" style="display:none;">Could not connect to JSON Server. Make sure it is running on port 3000.</div>
+
+    <!-- FLASHCARDS GRID -->
+    <section id="cardGrid" class="card-grid">
+      <!-- Cards are rendered here by app.js -->
+    </section>
+
+    <!-- EMPTY STATE -->
+    <div id="emptyState" class="empty-state" style="display:none;">
+      <p>📭 No flashcards found. Try a different filter or add a new one below.</p>
+    </div>
+
+    <!-- ADD NEW FLASHCARD FORM -->
+    <section class="form-section">
+      <h2>Add a New Flashcard</h2>
+      <form id="addCardForm" novalidate>
+
+        <div class="form-group">
+          <label for="word">Word / Phrase</label>
+          <input type="text" id="word" placeholder="e.g. Bonjour" />
+          <span class="field-error" id="wordError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="translation">English Translation</label>
+          <input type="text" id="translation" placeholder="e.g. Hello" />
+          <span class="field-error" id="translationError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="">-- Select Language --</option>
+            <option value="French">French</option>
+            <option value="Spanish">Spanish</option>
+            <option value="German">German</option>
+          </select>
+          <span class="field-error" id="languageError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">-- Select Category --</option>
+            <option value="Greetings">Greetings</option>
+            <option value="Animals">Animals</option>
+            <option value="Places">Places</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+          </select>
+          <span class="field-error" id="categoryError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="difficulty">Difficulty</label>
+          <select id="difficulty">
+            <option value="">-- Select Difficulty --</option>
+            <option value="Easy">Easy</option>
+            <option value="Medium">Medium</option>
+            <option value="Hard">Hard</option>
+          </select>
+          <span class="field-error" id="difficultyError"></span>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="example">Example Sentence</label>
+          <input type="text" id="example" placeholder="e.g. Bonjour, comment allez-vous?" />
+          <span class="field-error" id="exampleError"></span>
+        </div>
+
+        <button type="submit" class="btn-primary">Add Flashcard</button>
+        <span id="formSuccess" class="success-msg" style="display:none;">✅ Flashcard added!</span>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>FlashLingo &copy; 2025 — Web Technologies Capstone Project</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
